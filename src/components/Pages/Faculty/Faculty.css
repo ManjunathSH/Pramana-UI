@@ -1,0 +1,130 @@
+.faculty {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.faculty-header {
+  text-align: center;
+  padding: 40px 0;
+  background-color: #f5f5f5;
+  border-radius: 8px;
+  margin-bottom: 40px;
+}
+
+.faculty-header h1 {
+  color: #1a237e;
+  margin-bottom: 10px;
+}
+
+.faculty-header p {
+  color: #616161;
+  font-size: 1.2em;
+}
+
+.department {
+  margin-bottom: 50px;
+}
+
+.department h2 {
+  color: #1a237e;
+  margin-bottom: 30px;
+  text-align: center;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.faculty-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+.faculty-card {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.faculty-card:hover {
+  transform: translateY(-5px);
+}
+
+.faculty-info {
+  padding: 20px;
+}
+
+.faculty-info h3 {
+  color: #1a237e;
+  margin-bottom: 10px;
+}
+
+.faculty-info p {
+  margin: 5px 0;
+  color: #616161;
+}
+
+.designation {
+  font-weight: bold;
+  color: #303f9f;
+}
+
+.qualification {
+  font-style: italic;
+}
+
+.experience {
+  margin-top: 10px;
+  color: #424242;
+}
+
+.faculty-achievements {
+  background-color: #f5f5f5;
+  padding: 40px;
+  border-radius: 8px;
+}
+
+.faculty-achievements h2 {
+  text-align: center;
+  color: #1a237e;
+  margin-bottom: 30px;
+}
+
+.achievements-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.achievement-card {
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.achievement-card h3 {
+  color: #1a237e;
+  margin-bottom: 10px;
+}
+
+.achievement-card p {
+  color: #616161;
+}
+
+@media (max-width: 768px) {
+  .faculty {
+    padding: 10px;
+  }
+  
+  .faculty-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .achievements-grid {
+    grid-template-columns: 1fr;
+  }
+}
