@@ -6,7 +6,7 @@ const About = () => {
     <div className="about">
       <div className="about-header">
         <h1>About Pramana PU College</h1>
-        <p>Excellence in Education Since 2020</p>
+        <p>Excellence in Education Since 2009</p>
       </div>
 
       <div className="about-content">
